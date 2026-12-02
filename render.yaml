@@ -1,0 +1,18 @@
+# Render Blueprint: New > Blueprint, pick this repo, fill in the three values, Apply.
+services:
+  - type: web
+    name: raze
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: OWNER_KEY
+        sync: false
+      - key: UPSTASH_REDIS_REST_URL
+        sync: false
+      - key: UPSTASH_REDIS_REST_TOKEN
+        sync: false

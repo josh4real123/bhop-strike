@@ -1,0 +1,14 @@
+{
+  "name": "raze",
+  "version": "1.0.0",
+  "description": "Bhop Strike: first-person bhop parkour with CS-style movement, knives, leaderboards and online 1v1 / duo co-op.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
